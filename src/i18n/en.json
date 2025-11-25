@@ -1,0 +1,153 @@
+{
+  "nav": {
+    "about": "About",
+    "interests": "Interests",
+    "education": "Education",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "João Jordan",
+    "subtitle": "Software Developer | Scrum Master",
+    "cta": "View Projects"
+  },
+  "about": {
+    "title": "About",
+    "summary": "Flutter Mobile Developer with 3+ years of experience building iOS and Android apps, graduated in Control and Automation Engineering. Specialized in responsive interfaces, API integration and state management, with strong mastery of Flutter, Dart and agile practices. Currently building my own Scrum‑based project management tool, applying my passion for agile methods and automation. Committed to delivering robust solutions and impactful digital experiences, especially in the live events domain.",
+    "highlights": [
+      "Reduced post‑sales maintenance ticket response time by 25% through process automation in the Movement Connect app.",
+      "Reduced technical visit ticket creation by 35% by implementing the Movement One Ticket Management Dashboard, leading to a 10% reduction in post‑sales ticket handling costs."
+    ]
+  },
+  "interests": {
+    "title": "Interests",
+    "items": ["Mobile", "Web", "Backend", "Frontend"]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "course": "Professional Scrum Master I",
+        "institution": "Scrum.org",
+        "period": "2025"
+      },
+      {
+        "course": "Control and Automation Engineering",
+        "institution": "UTFPR-CP",
+        "period": "2016 – 2022"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "languages": ["Dart", "Python", "C++", "JavaScript"],
+    "frameworks": [
+      "Flutter",
+      "React",
+      "Django",
+      "FastAPI",
+      "Node.js",
+      "Express",
+      "Spring Boot"
+    ],
+    "tools": ["Git", "Docker", "Jenkins"],
+    "databases": ["MySQL", "PostgreSQL", "SQL Server"],
+    "cloud": ["AWS", "GCP"],
+    "practices": ["TDD", "SOLID", "Design Patterns", "Scrum"]
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      "Brudden Equipamentos Ltda — Full‑Stack Software Developer | 2023 – Present",
+      "Bovine Vision — Full‑Stack Software Developer | 2025 – Present"
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "name": "Movement Connect",
+        "description": "Mobile app for project management focused on efficiency and collaboration.",
+        "type": "Mobile",
+        "tech": [
+          "Flutter",
+          "Dart",
+          "Django",
+          "Python",
+          "MySQL",
+          "AWS",
+          "Docker"
+        ],
+        "links": {
+          "website": "https://movementconnect.com.br",
+          "playStore": "https://play.google.com/store/apps/details?id=com.eprodutiva.movequipamentos.android",
+          "appStore": "https://apps.apple.com/br/app/movement-connect/id1434100569"
+        },
+        "images": ["/images/movement_connect/equipments_screen.jpg"]
+      },
+      {
+        "name": "Movement One",
+        "description": "Internal ticket management dashboard for technical support, focused on cost reduction and improving customer satisfaction.",
+        "type": "Web",
+        "tech": [
+          "Flutter Web",
+          "Dart",
+          "Express",
+          "JavaScript",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Grafana",
+          "Prometheus"
+        ],
+        "links": {
+          "website": "https://movement.com.br"
+        },
+        "images": ["/images/movement_one_panel/movement_one_panel1.png"]
+      },
+      {
+        "name": "Movement One",
+        "description": "Mobile app to manage and track maintenance tickets for Movement customers. Replacement for the Movement Connect app, integrated with the new Movement digital ecosystem for a faster and more efficient experience.",
+        "type": "Mobile",
+        "tech": [
+          "Flutter",
+          "Dart",
+          "Spring Boot",
+          "JavaScript",
+          "PostgreSQL",
+          "AWS",
+          "OneSignal",
+          "Docker",
+          "Grafana",
+          "Prometheus"
+        ],
+        "links": {
+          "playStore": "https://play.google.com/store/apps/details?id=com.movement.one",
+          "appStore": "https://apps.apple.com/br/app/movement-one/id6746490989"
+        },
+        "images": ["/images/movement_one/movement_one1.jpg"]
+      },
+      {
+        "name": "Bovine Vision",
+        "description": "Web and mobile platform for monitoring and analyzing cattle data, with emphasis on security and privacy.",
+        "type": "Mobile",
+        "tech": [
+          "Flutter",
+          "Dart",
+          "Spring Boot",
+          "JavaScript",
+          "PostgreSQL",
+          "OneSignal",
+          "GCP",
+          "Docker"
+        ],
+        "links": {
+          "website": "https://bovinevision.com"
+        },
+        "images": ["/images/bovine_vision/bovine_vision_app.jpeg"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "interests": "Interesses",
+    "education": "Formação",
+    "skills": "Habilidades",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "language": "Idioma"
+  },
+  "hero": {
+    "title": "João Jordan",
+    "subtitle": "Desenvolvedor de Software | Scrum Master",
+    "cta": "Ver Projetos"
+  },
+  "about": {
+    "title": "Sobre",
+    "summary": "Desenvolvedor Mobile Flutter com mais de 3 anos de experiência em aplicativos iOS e Android, formado em Engenharia de Controle e Automação. Especializado em interfaces responsivas, integração de APIs e gerenciamento de estado, com sólido domínio de Flutter, Dart e práticas ágeis. Atualmente desenvolvo minha própria ferramenta de gestão de projetos baseada em Scrum, aplicando minha paixão por metodologias ágeis e automação. Comprometido em entregar soluções robustas e experiências digitais impactantes, especialmente no universo de eventos ao vivo.",
+    "highlights": [
+      "Redução de 25% no tempo de atendimento de tickets de manutenção do pós-vendas através da automação de processsos do app Movement Connect.",
+      "Redução 35% na criação de tickets visita técnica, através da implementação do Painel de Gestão de Tickets Movement One, gerando redução de 10% no custo de atendimento de tickets do pós-vendas."
+    ]
+  },
+  "interests": {
+    "title": "Interesses",
+    "items": ["Mobile", "Web", "Backend", "Frontend"]
+  },
+  "education": {
+    "title": "Formação",
+    "items": [
+      {
+        "course": "Professional Scrum Master I",
+        "institution": "Scrum.org",
+        "period": "2025"
+      },
+      {
+        "course": "Engenharia de Controle e Automação",
+        "institution": "UTFPR-CP",
+        "period": "2016 – 2022"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades",
+    "languages": ["Dart", "Python", "C++", "JavaScript"],
+    "frameworks": [
+      "Flutter",
+      "React",
+      "Django",
+      "FastAPI",
+      "Node.js",
+      "Express",
+      "Spring Boot"
+    ],
+    "tools": ["Git", "Docker", "Jenkins"],
+    "databases": ["MySQL", "PostgreSQL", "SQLServer"],
+    "cloud": ["AWS", "GCP"],
+    "practices": ["TDD", "SOLID", "Design Patterns", "Scrum"]
+  },
+  "experience": {
+    "title": "Experiência",
+    "items": [
+      "Brudden Equipamentos Ltda - Desenvolvedor de Software Full Stack | 2023 - Atual",
+      "Bovine Vision - Desenvolvedor de Software Full Stack | 2025 - Atual"
+    ]
+  },
+  "projects": {
+    "title": "Projetos",
+    "items": [
+      {
+        "name": "Movement Connect",
+        "description": "Aplicativo móvel para gestão e acompanhamento de tickets de manutenção dos clientes da Movement.",
+        "type": "Mobile",
+        "tech": [
+          "Flutter",
+          "Dart",
+          "Django",
+          "Python",
+          "MySQL",
+          "AWS",
+          "Docker"
+        ],
+        "links": {
+          "website": "https://movementconnect.com.br",
+          "playStore": "https://play.google.com/store/apps/details?id=com.eprodutiva.movequipamentos.android",
+          "appStore": "https://apps.apple.com/br/app/movement-connect/id1434100569"
+        },
+        "images": ["/images/movement_connect/equipments_screen.jpg"]
+      },
+      {
+        "name": "Painel de Gestão Movement One",
+        "description": "Painel interno de gestão de tickets para suporte técnico, com foco em redução de custos e melhoria na satisfação do cliente.",
+        "type": "Web",
+        "tech": [
+          "Flutter Web",
+          "Dart",
+          "Express",
+          "JavaScript",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Grafana",
+          "Prometheus"
+        ],
+        "links": {
+          "website": "https://movement.com.br"
+        },
+        "images": ["/images/movement_one_panel/movement_one_panel1.png"]
+      },
+      {
+        "name": "Movement One",
+        "description": "Aplicativo móvel para gestão e acompanhamento de tickets de manutenção dos clientes da Movement. Substituto do aplicativo Movement Connect. Com foco na integração com o novo ecossistema digital da Movement, proporcionando uma experiência mais ágil e eficiente para os clientes.",
+        "type": "Mobile",
+        "tech": [
+          "Flutter",
+          "Dart",
+          "Spring Boot",
+          "JavaScript",
+          "PostgreSQL",
+          "AWS",
+          "OneSignal",
+          "Docker",
+          "Grafana",
+          "Prometheus"
+        ],
+        "links": {
+          "playStore": "https://play.google.com/store/apps/details?id=com.movement.one",
+          "appStore": "https://apps.apple.com/br/app/movement-one/id6746490989"
+        },
+        "images": ["/images/movement_one/movement_one1.jpg"]
+      },
+      {
+        "name": "Bovine Vision",
+        "description": "Plataforma mobile para monitoramento e análise de dados de animais bovinos, com foco em segurança e privacidade.",
+        "type": "Mobile",
+        "tech": [
+          "Flutter",
+          "Dart",
+          "Spring Boot",
+          "JavaScript",
+          "PostgreSQL",
+          "OneSignal",
+          "GCP",
+          "Docker"
+        ],
+        "links": {
+          "website": "https://bovinevision.com"
+        },
+        "images": ["/images/bovine_vision/bovine_vision_app.jpeg"]
+      }
+    ]
+  }
+}

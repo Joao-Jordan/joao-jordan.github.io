@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --color-primary: #5B82FF;
+  --color-secondary: #FF8040;
+  --color-bg: #121212;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: #ffffff;
+}
+
+html { scroll-behavior: smooth; }
+
+.theme-alt {
+  --color-primary: #7C3AED;
+  --color-secondary: #22D3EE;
+  --color-bg: #0B0B12;
+}
+
+.aurora {
+  position: relative;
+}
+.aurora::before,
+.aurora::after {
+  content: "";
+  position: absolute;
+  inset: -20vh -20vw;
+  background: radial-gradient(40vw 40vh at 20% 30%, var(--color-primary) 0%, transparent 60%),
+              radial-gradient(30vw 30vh at 80% 20%, var(--color-secondary) 0%, transparent 60%),
+              radial-gradient(25vw 25vh at 50% 80%, #ffffff10 0%, transparent 60%);
+  filter: blur(60px);
+  opacity: 0.6;
+  animation: auroraMove 18s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+.aurora::after { animation-delay: 4s; opacity: 0.4; }
+
+@keyframes auroraMove {
+  0% { transform: translate3d(0,0,0) scale(1); }
+  50% { transform: translate3d(-2%, 2%, 0) scale(1.02); }
+  100% { transform: translate3d(2%, -2%, 0) scale(1.04); }
+}
+
+.reveal { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+.card {
+  position: relative;
+  border-radius: 0.75rem;
+  background: color-mix(in oklab, white 3%, transparent);
+  backdrop-filter: blur(8px);
+  border: 1px solid color-mix(in oklab, white 8%, transparent);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+  opacity: .08;
+  filter: blur(10px);
+  transition: opacity .2s ease;
+  pointer-events: none;
+}
+
+.grid-asym { display: grid; gap: 1.5rem; }
+@media (min-width: 768px) {
+  .grid-asym { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .span-7 { grid-column: span 7 / span 7; }
+  .span-5 { grid-column: span 5 / span 5; }
+  .span-6 { grid-column: span 6 / span 6; }
+  .span-12 { grid-column: span 12 / span 12; }
+}
