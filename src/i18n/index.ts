@@ -3,15 +3,14 @@ import { initReactI18next } from 'react-i18next'
 import pt from './pt.json'
 import en from './en.json'
 
-const saved = typeof window !== 'undefined' ? localStorage.getItem('lang') : null
-const lng = saved || 'pt'
+const lng = 'en'
 
 i18n
   .use(initReactI18next)
   .init({
     resources: {
-      pt: { translation: pt },
       en: { translation: en },
+      pt: { translation: pt },
     },
     lng,
     fallbackLng: 'pt',
@@ -19,4 +18,3 @@ i18n
   })
 
 export default i18n
-

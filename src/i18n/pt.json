@@ -15,11 +15,8 @@
   },
   "about": {
     "title": "Sobre",
-    "summary": "Desenvolvedor Mobile Flutter com mais de 3 anos de experiência em aplicativos iOS e Android, formado em Engenharia de Controle e Automação. Especializado em interfaces responsivas, integração de APIs e gerenciamento de estado, com sólido domínio de Flutter, Dart e práticas ágeis. Atualmente desenvolvo minha própria ferramenta de gestão de projetos baseada em Scrum, aplicando minha paixão por metodologias ágeis e automação. Comprometido em entregar soluções robustas e experiências digitais impactantes, especialmente no universo de eventos ao vivo.",
-    "highlights": [
-      "Redução de 25% no tempo de atendimento de tickets de manutenção do pós-vendas através da automação de processsos do app Movement Connect.",
-      "Redução 35% na criação de tickets visita técnica, através da implementação do Painel de Gestão de Tickets Movement One, gerando redução de 10% no custo de atendimento de tickets do pós-vendas."
-    ]
+    "summary": "Desenvolvedor de Software e Scrum Master com mais de 3 anos de experiência em aplicativos iOS e Android. Formado em Engenharia de Controle e Automação, atuo com foco na entrega de valor e em experiências digitais que geram impacto real. Minha expertise inclui desenvolvimento de interfaces responsivas, criação e integração de APIs, e gerenciamento eficiente de estado. Trabalho com Flutter e Dart aplicando práticas ágeis para entregar soluções robustas que atendem às necessidades dos clientes. Acredito que tecnologia deve resolver problemas reais, e é isso que me motiva a buscar sempre a melhor solução para cada desafio.",
+    "highlights": []
   },
   "interests": {
     "title": "Interesses",

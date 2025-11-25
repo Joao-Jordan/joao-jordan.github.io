@@ -21,6 +21,16 @@ export default function App() {
     initReveal()
   }, [i18n.language])
 
+  const emojiFor = (h: string) => {
+    const s = h.toLowerCase()
+    if (s.includes('tempo')) return '⏱️'
+    if (s.includes('custo')) return '💸'
+    if (s.includes('autom')) return '⚙️'
+    if (s.includes('ticket')) return '🎫'
+    if (s.includes('satisf')) return '😊'
+    return '✅'
+  }
+
   const nameStr = (p: any) => (typeof p === 'object' && typeof p.name === 'string') ? p.name.toLowerCase() : ''
   const isMovementOne = (p: any) => nameStr(p).includes('movement one')
   const isPanel = (p: any) => isMovementOne(p) && ((p.type === 'Web') || (Array.isArray(p.images) && p.images.some((s: string) => s.includes('movement_one_panel'))))
@@ -60,11 +70,14 @@ export default function App() {
           <div className="md:col-span-8">
             <Section id="about" title={t('about.title')}>
               <p className="text-white/80 reveal" data-reveal>{t('about.summary')}</p>
-              <ul className="list-disc pl-6 text-white/80 reveal" data-reveal>
+              <div className="grid gap-2 reveal" data-reveal>
                 {highlights.map((h, i) => (
-                  <li key={i}>{h}</li>
+                  <div key={i} className="flex items-start gap-3">
+                    <span className="text-3xl leading-none" aria-hidden>{emojiFor(h)}</span>
+                    <span className="text-white/80">{h}</span>
+                  </div>
                 ))}
-              </ul>
+              </div>
             </Section>
           </div>
         </div>

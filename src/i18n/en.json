@@ -15,11 +15,8 @@
   },
   "about": {
     "title": "About",
-    "summary": "Flutter Mobile Developer with 3+ years of experience building iOS and Android apps, graduated in Control and Automation Engineering. Specialized in responsive interfaces, API integration and state management, with strong mastery of Flutter, Dart and agile practices. Currently building my own Scrum‑based project management tool, applying my passion for agile methods and automation. Committed to delivering robust solutions and impactful digital experiences, especially in the live events domain.",
-    "highlights": [
-      "Reduced post‑sales maintenance ticket response time by 25% through process automation in the Movement Connect app.",
-      "Reduced technical visit ticket creation by 35% by implementing the Movement One Ticket Management Dashboard, leading to a 10% reduction in post‑sales ticket handling costs."
-    ]
+    "summary": "Software Developer and Scrum Master with 3+ years of experience in iOS and Android apps. Graduated in Control and Automation Engineering, I focus on delivering value and digital experiences that create real impact. My expertise includes building responsive interfaces, designing and integrating APIs, and efficient state management. I work with Flutter and Dart applying agile practices to deliver robust solutions that meet client needs. I believe technology should solve real problems, which drives me to always seek the best solution for each challenge.",
+    "highlights": []
   },
   "interests": {
     "title": "Interests",
@@ -69,7 +66,7 @@
     "items": [
       {
         "name": "Movement Connect",
-        "description": "Mobile app for project management focused on efficiency and collaboration.",
+        "description": "Mobile app for managing and tracking maintenance tickets for Movement customers.",
         "type": "Mobile",
         "tech": [
           "Flutter",
@@ -88,7 +85,7 @@
         "images": ["/images/movement_connect/equipments_screen.jpg"]
       },
       {
-        "name": "Movement One",
+        "name": "Movement One Management Panel",
         "description": "Internal ticket management dashboard for technical support, focused on cost reduction and improving customer satisfaction.",
         "type": "Web",
         "tech": [
@@ -131,7 +128,7 @@
       },
       {
         "name": "Bovine Vision",
-        "description": "Web and mobile platform for monitoring and analyzing cattle data, with emphasis on security and privacy.",
+        "description": "Mobile platform for monitoring and analyzing cattle data, with emphasis on security and privacy.",
         "type": "Mobile",
         "tech": [
           "Flutter",
